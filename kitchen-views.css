@@ -14,7 +14,6 @@ header .brand-logo{max-height:104px;width:155px;object-fit:contain}header nav .c
 .home-tools>a{padding:23px;border:1px solid #d1ddd3;border-radius:18px;background:#fff;display:grid;grid-template-columns:38px 1fr;gap:6px 12px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
 .home-tools>a:hover{transform:translateY(-3px);box-shadow:0 8px 20px #204c3b12}.home-tool-icon{grid-row:span 2;color:var(--green);font-size:2rem}.home-tools strong{font-size:1.15rem}.home-tools a>span:last-child{font-size:.94rem;color:#53665a;line-height:1.5}
 body .daily-feature{max-width:1136px;margin:0 auto 36px;grid-template-columns:180px 1fr;border-radius:18px;overflow:hidden;min-height:0}
-body[data-kitchen-view="daily"] main>.daily-feature{margin-top:24px}
 .daily-feature .daily-photo{min-height:190px}.daily-feature .daily-photo .card-art{height:100%;min-height:190px}.daily-feature .daily-copy{padding:22px 28px;position:relative}
 .daily-feature h2{font-size:1rem;margin:4px 0}.daily-feature h3{font-size:1.6rem;margin:6px 0}.daily-feature .daily-date{font-size:.875rem;margin:4px 0}.daily-copy>p:not(.daily-date){display:none}.daily-feature .eyebrow{display:none}.daily-feature .primary{padding:10px 16px;margin-top:8px}
 .view-back{display:inline-block;color:var(--green);font-size:.94rem;font-weight:650;margin-bottom:20px;text-decoration:underline;text-underline-offset:4px}
@@ -29,3 +28,47 @@ body footer{flex-wrap:wrap;padding:20px}.collection .section-top{display:block}}
 @media(max-width:580px){header{justify-content:center}header nav{width:100%;justify-content:center;gap:10px 16px}header nav>a{display:inline-flex!important;align-items:center;min-height:36px}header .brand-logo{width:100px;max-height:68px}header nav button{min-height:36px}body footer #sync-favorites-link{display:inline-block;font-size:.875rem}.daily-feature{padding:12px;gap:14px}}
 
 footer #copy-public-link{display:inline-block;background:transparent;border:1px solid #b6c6b8;color:#204c3b;padding:9px 12px;border-radius:20px;font:inherit;font-size:.875rem;cursor:pointer}
+
+/* Give the landing view one full-size featured recipe. */
+header .brand-logo {
+  width: clamp(180px, 21vw, 270px);
+  max-height: none;
+}
+body[data-kitchen-view="daily"] main>.daily-feature {
+  width: calc(100% - 48px);
+  max-width: 1200px;
+  box-sizing: border-box;
+  margin: 24px auto 36px;
+  padding: clamp(16px, 3vw, 36px);
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(20px, 4vw, 56px);
+}
+body[data-kitchen-view="daily"] .daily-photo .card-art {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3 / 2;
+}
+body[data-kitchen-view="daily"] .daily-photo img {
+  position: absolute;
+  inset: 0;
+}
+body[data-kitchen-view="daily"] .daily-copy { padding: 0; }
+body[data-kitchen-view="daily"] .daily-copy h2 {
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+body[data-kitchen-view="daily"] .daily-copy h3 {
+  font-size: clamp(2rem, 4.25vw, 3.75rem);
+  margin: 10px 0 16px;
+}
+body[data-kitchen-view="daily"] .daily-copy .primary { padding: 13px 22px; }
+@media (max-width: 760px) {
+  header .brand-logo { width: clamp(175px, 48vw, 220px); }
+  body[data-kitchen-view="daily"] main>.daily-feature {
+    width: calc(100% - 32px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin: 14px auto 28px;
+  }
+  body[data-kitchen-view="daily"] .daily-photo { min-height: 0; }
+  body[data-kitchen-view="daily"] .daily-copy { padding: 0 4px 4px; }
+}

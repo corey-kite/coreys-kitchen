@@ -3,7 +3,7 @@
 body[data-kitchen-view] main>.hero,body[data-kitchen-view] main>.home-tools,body[data-kitchen-view] main>.daily-feature,body[data-kitchen-view] main>#meal-planner,body[data-kitchen-view] main>#recipes,body[data-kitchen-view] main>#shopping-shortcut,body[data-kitchen-view] main>.ribbon,body[data-kitchen-view] main>.kitchen-note{display:none}
 body[data-kitchen-view="home"] main>.hero{display:grid}
 body[data-kitchen-view="home"] main>.home-tools{display:grid}
-body[data-kitchen-view="home"] main>.daily-feature:not([hidden]){display:grid}
+body[data-kitchen-view="daily"] main>.daily-feature:not([hidden]),body[data-kitchen-view="home"] main>.daily-feature:not([hidden]){display:grid}
 body[data-kitchen-view="calendar"] main>#meal-planner,body[data-kitchen-view="recipes"] main>#recipes{display:block}
 header{padding-top:12px;padding-bottom:12px}header nav{gap:12px;flex-wrap:wrap}header nav a[aria-current="page"]{color:var(--green);text-decoration:underline;text-underline-offset:7px}
 header .brand-logo{max-height:104px;width:155px;object-fit:contain}header nav .copy-public-link{display:none}
@@ -14,6 +14,7 @@ header .brand-logo{max-height:104px;width:155px;object-fit:contain}header nav .c
 .home-tools>a{padding:23px;border:1px solid #d1ddd3;border-radius:18px;background:#fff;display:grid;grid-template-columns:38px 1fr;gap:6px 12px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
 .home-tools>a:hover{transform:translateY(-3px);box-shadow:0 8px 20px #204c3b12}.home-tool-icon{grid-row:span 2;color:var(--green);font-size:2rem}.home-tools strong{font-size:1.15rem}.home-tools a>span:last-child{font-size:.94rem;color:#53665a;line-height:1.5}
 body .daily-feature{max-width:1136px;margin:0 auto 36px;grid-template-columns:180px 1fr;border-radius:18px;overflow:hidden;min-height:0}
+body[data-kitchen-view="daily"] main>.daily-feature{margin-top:24px}
 .daily-feature .daily-photo{min-height:190px}.daily-feature .daily-photo .card-art{height:100%;min-height:190px}.daily-feature .daily-copy{padding:22px 28px;position:relative}
 .daily-feature h2{font-size:1rem;margin:4px 0}.daily-feature h3{font-size:1.6rem;margin:6px 0}.daily-feature .daily-date{font-size:.875rem;margin:4px 0}.daily-copy>p:not(.daily-date){display:none}.daily-feature .eyebrow{display:none}.daily-feature .primary{padding:10px 16px;margin-top:8px}
 .view-back{display:inline-block;color:var(--green);font-size:.94rem;font-weight:650;margin-bottom:20px;text-decoration:underline;text-underline-offset:4px}

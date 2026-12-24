@@ -1591,6 +1591,31 @@ const freshSausageCollection = [
     "Source",
     "Adapted from Eazy Peazy Mama (@eazypeazymama) on TikTok https://www.tiktok.com/@eazypeazymama/video/7715268998111268109",
     "Photo: AI-generated serving suggestion created for Corey’s Kitchen."
+  ],
+  "onePoundLines": [
+    "Batch size: 1 pound ground beef",
+    "Ingredients",
+    "1 pound ground beef",
+    "5 dried guajillo chiles",
+    "1 dried pasilla chile",
+    "2–3 garlic cloves",
+    "1 tablespoon salt",
+    "1 tablespoon black pepper",
+    "1 tablespoon paprika",
+    "1 tablespoon onion powder",
+    "1 tablespoon garlic powder",
+    "1 tablespoon cumin",
+    "1 tablespoon oregano",
+    "2 teaspoons (10 mL) white vinegar",
+    "Water, just enough to blend",
+    "Directions",
+    "Remove the stems and seeds from both kinds of dried chiles. Boil the chiles in water until soft, then drain.",
+    "Blend the softened chiles and garlic until smooth, adding just enough water to keep the blender moving.",
+    "Put the beef in a large bowl. Add the dry seasonings, vinegar, and chile purée. Mix until evenly seasoned.",
+    "Cook right away, breaking up the chorizo in a skillet until the beef reaches 160°F, or portion it into freezer bags and freeze for later.",
+    "Source",
+    "Adapted from Eazy Peazy Mama (@eazypeazymama) on TikTok https://www.tiktok.com/@eazypeazymama/video/7715268998111268109",
+    "Photo: AI-generated serving suggestion created for Corey’s Kitchen."
   ]
 },
   {

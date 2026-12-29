@@ -5768,7 +5768,7 @@ let shape=type.includes('Beverages')?`<ellipse cx="120" cy="133" rx="43" ry="7" 
 function favorite(id){if(saved.has(id))saved.delete(id);else saved.add(id);try{localStorage.setItem(favoriteStorageKey,JSON.stringify([...saved]));}catch{toast('This browser can’t keep an offline favorites copy.');}window.dispatchEvent(new CustomEvent('coreys:favorite-change',{detail:{id,selected:saved.has(id)}}));render();if(current)updateFavoriteButton();}
 function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2200);}
 const cookbookGroups = [
- ['Breads & Bagels',[243,244,237,8,9,163,222,228,212,12,13,10,11,14,15]],
+ ['Breads & Bagels',[253,243,244,237,8,9,163,222,228,212,12,13,10,11,14,15]],
  ['Slow Cooker Meals',[242,232,130,230,29,32,44,46,36,47,201,30,31,33,35,37,41,42,43,45,34,38,39,40,137]],
  ['Beef, Pork & Lamb',[218,231,113,21,150,49,48,50,51,52,53,187,55,202,22]],
  ['Chicken & Turkey',[215,155,23,24,28,25,26,199,197,120,200,106,58,220,221]],
